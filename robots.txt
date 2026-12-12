@@ -6,10 +6,3 @@ Allow: /
 
 # Sitemap location
 Sitemap: https://rapidpromemphis.com/sitemap.xml
-
-# Old test/dev pages are no longer deployed (they 404), so they are not blocked here; Google can see them gone
-Disallow: /dashboard/
-Disallow: /memphis-services-quick-fix.html
-Disallow: /functions/
-Disallow: /node_modules/
-Disallow: /tools/
