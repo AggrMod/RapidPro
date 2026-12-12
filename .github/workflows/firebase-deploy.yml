@@ -1,19 +1,6 @@
 name: Deploy to Firebase
 
 on:
-  push:
-    branches:
-      - main
-      - dev
-    paths:
-      - 'functions/**'
-      - 'public/**'
-      - 'js/**'
-      - 'css/**'
-      - '*.html'
-      - 'firebase.json'
-      - 'firestore.rules'
-      - 'firestore.indexes.json'
   workflow_dispatch:
 
 jobs:
