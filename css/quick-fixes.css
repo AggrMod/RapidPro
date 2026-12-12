@@ -30,3 +30,10 @@ html, body {
     right: auto !important;
   }
 }
+/* Breadcrumb and plain bullet list used on service pages */
+.crumbs { display: flex; flex-wrap: wrap; justify-content: flex-start; gap: .4rem; font-size: .85rem; color: #4b5563; margin: 0 auto 1rem; max-width: 1100px; text-align: left; }
+.crumbs a { color: #b45309; text-decoration: none; }
+.crumbs span { margin: 0; flex: none; }
+.symptoms { max-width: 900px; margin: 1.5rem auto 0; padding-left: 1.2rem; line-height: 1.7; }
+.symptoms li { margin: .35rem 0; }
+.services:not(:has(.service-grid)) + .services:not(:has(.service-grid)) { padding-top: 0; }
