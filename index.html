@@ -1957,20 +1957,6 @@
             observer.observe(el);
         });
 
-        // Performance: Lazy load video (source is only attached on desktop, see hero)
-        const video = document.querySelector('video');
-        if (video && video.querySelector('source') && 'IntersectionObserver' in window) {
-            const videoObserver = new IntersectionObserver((entries) => {
-                entries.forEach(entry => {
-                    if (entry.isIntersecting) {
-                        const p = video.play();
-                        if (p && p.catch) p.catch(() => {});
-                        videoObserver.unobserve(video);
-                    }
-                });
-            });
-            videoObserver.observe(video);
-        }
     </script>
     <script src="/js/lead-tracking.js" defer></script>
     <script src="/js/call-bar.js" defer></script>
