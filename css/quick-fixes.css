@@ -37,3 +37,4 @@ html, body {
 .symptoms { max-width: 900px; margin: 1.5rem auto 0; padding-left: 1.2rem; line-height: 1.7; }
 .symptoms li { margin: .35rem 0; }
 .services:not(:has(.service-grid)) + .services:not(:has(.service-grid)) { padding-top: 0; }
+.services-intro + .services-intro { margin-top: 1rem; }
